@@ -1,0 +1,26 @@
+AZAI TEXT STORAGE ONLINE — PETUNJUK
+
+File:
+- index.html: website.
+- setup.sql: database + aturan privasi.
+
+SETUP SUPABASE
+1. Buat project di https://supabase.com/
+2. Buka SQL Editor > New query.
+3. Salin semua isi setup.sql, tempel, lalu tekan Run.
+4. Buka Project Settings > API.
+5. Salin Project URL dan publishable key (atau anon public key).
+6. Edit index.html. Ganti PASTE_PROJECT_URL_HERE dan PASTE_PUBLISHABLE_OR_ANON_KEY_HERE dengan nilaimu.
+7. Upload index.html ke layanan hosting HTML statis.
+
+CARA PAKAI
+1. Buka website, masukkan Access Key uji coba 123123.
+2. Daftar/login menggunakan email.
+3. Upload teks; sistem membuat azai://KODE.STN.
+4. Cari teks dengan memasukkan link tadi.
+
+KEAMANAN
+- Jangan pernah memasukkan service_role key ke HTML. Hanya publishable/anon key.
+- Access Key 123123 hanya gerbang tampilan, bukan perlindungan database. Ganti sebelum penggunaan sungguhan.
+- Siapa pun yang memiliki link unik dapat membaca teks yang dibagikan. Jangan simpan password atau informasi rahasia.
+- Coba dengan data contoh yang tidak sensitif dahulu.
